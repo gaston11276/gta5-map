@@ -1,0 +1,28 @@
+/* Design tokens — consolidated from the monolith's inline :root block.
+   Change a value here and it cascades through every component. */
+:root {
+  /* Surfaces */
+  --bg: #0d1117;
+  --sidebar: #0d1117;
+  --panel: #161b22;
+  --border: rgba(255, 255, 255, 0.07);
+  --hover: rgba(255, 255, 255, 0.04);
+
+  /* Text */
+  --text: #e6edf3;
+  --muted: #8b949e;
+
+  /* Brand */
+  --accent: #f7c948;
+
+  /* Geometry */
+  --radius: 10px;
+  --sidebar-w: 360px;
+  --rp-width: 460px;
+
+  /* Card-body aliases (used by ported card markup / block components) */
+  --color-bg-p: var(--panel);
+  --color-bg-s: rgba(255, 255, 255, 0.05);
+  --color-bg-t: rgba(255, 255, 255, 0.08);
+  --color-border: var(--border);
+}
